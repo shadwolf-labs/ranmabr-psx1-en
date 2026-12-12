@@ -1,0 +1,521 @@
+ID	GROUP	CHANNEL	CLIP	START	END	ENGLISH
+v001	AK_A	0	c0_000	0.00	0.78	
+v002	AK_A	0	c0_000	0.60	5.00	Oh... I won...
+v003	AK_A	0	c0_000	2.74	9.38	I beat Ranma...
+v004	AK_A	0	c0_000	9.72	13.28	I let you win, okay? I mean, how do I put it...
+v005	AK_A	0	c0_000	14.52	16.86	I feel kinda good!
+v006	AK_A	0	c0_000	17.84	19.56	Aren't you full of yourself.
+v007	AK_A	0	c0_000	20.54	24.70	Don't sulk, don't sulk. | Anyway, I'm glad you're safe.
+v008	AK_A	0	c0_000	25.90	31.82	Well... sorry I made you worry.
+v009	AK_A	1	c1_000	0.00	10.60	Defeated, I have no reason to linger here. | At last, I can ascend to heaven.
+v010	AK_A	1	c1_000	10.52	17.70	It's passing on... | So the treasure was an oni's soul?
+v011	AK_A	1	c1_000	18.94	22.00	This wasn't supposed to happen...
+v012	AK_A	3	c3_000	0.68	6.20	Akane, I'm sorry, but won't you leave the treasure to me?
+v013	AK_A	3	c3_000	6.94	9.40	Just cool your head there for a while.
+v014	AK_A	4	c4_000	0.76	4.12	Ranma, where on earth are you?
+v015	AK_A	4	c4_000	4.40	7.50	Akane! Our match not finished yet!
+v016	AK_A	5	c5_000	0.00	6.58	I won... against the Yamasen-ken... | I can't believe it...
+v017	AK_A	5	c5_000	6.02	9.76	Impossible... Me, beaten by a mere girl...
+v018	AK_A	6	c6_000	1.12	7.30	Hahahahahaha!
+v019	AK_A	6	c6_000	3.86	7.76	You're cute even when you get all flustered.
+v020	AK_A	6	c6_000	7.42	9.08	I am NOT flustered!
+v021	AK_A	7	c7_000	1.00	4.50	Geez, I don't have time for this.
+v022	AK_A	7	c7_000	4.06	9.48	How cruel. It was just an old man's little joke.
+v023	AK_B	0	c0_001	0.66	1.88	Ranma!
+v024	AK_B	0	c0_001	2.16	4.82	Akane! What are you doing here?
+v025	AK_B	0	c0_001	5.34	9.42	What do you mean? | You got kidnapped, so I came to rescue you!
+v026	AK_B	0	c0_001	10.04	14.26	If I waited for a slowpoke like you to save me, | the year would be over!
+v027	AK_B	0	c0_001	14.76	21.06	What's that supposed to mean? | I get it. You were having fun with that demon girl.
+v028	AK_B	0	c0_001	21.54	25.52	Wh-what are you talking about?! | You're always, always...!
+v029	AK_B	0	c0_001	26.02	27.62	Always what?
+v030	AK_B	0	c0_001	28.46	30.42	Hey, are you picking a fight?
+v031	AK_B	0	c0_001	30.98	33.88	Fine by me. Bring it on!
+v032	AK_B	1	c1_001	0.56	1.66	Rouge!
+v033	AK_B	1	c1_001	2.08	8.02	Thanks to you all, I have safely obtained the Oni's Treasure.
+v034	AK_B	1	c1_001	8.32	14.48	In other words, the soul of the oni called Signaloni | has merged with me.
+v035	AK_B	1	c1_001	14.58	19.80	So the secret of the treasure was... an oni?
+v036	AK_B	1	c1_001	20.08	23.66	Now I truly fear nothing!
+v037	AK_B	1	c1_001	23.84	27.02	Who dares disturb my slumber?
+v038	AK_B	1	c1_001	26.90	33.66	For as of this moment, I possess the power | of the mightiest oni, Signaloni!
+v039	AK_B	1	c1_001	35.04	38.86	And I no longer need to turn into Asura.
+v040	AK_B	1	c1_001	40.24	43.06	So it's farewell to stiff shoulders!
+v041	AK_B	1	c1_001	43.30	49.44	My name is Signaloni. None can match my fists!
+v042	AK_B	1	c1_001	50.10	56.60	Now, please be the test subjects for my new power.
+v043	AK_B	1	c1_001	56.60	57.38	
+v044	AK_B	1	c1_001	57.52	59.04	You've got to be kidding!
+v045	AK_B	1	c1_001	59.58	60.50	
+v046	AK_B	1	c1_001	60.50	61.06	
+v047	AK_B	1	c1_001	61.06	61.10	
+v048	AK_B	3	c3_001	0.62	5.20	Akane, kindly leave my idiot son to me.
+v049	AK_B	3	c3_001	5.28	10.10	Mr. Saotome! Don't tell me you care more | about the treasure than Ranma...
+v050	AK_B	3	c3_001	9.80	13.30	Naturally! The treasure, I said!
+v051	AK_B	3	c3_001	13.54	15.82	I was an idiot to ask.
+v052	AK_B	4	c4_001	0.72	2.52	Shampoo save Ranma!
+v053	AK_B	4	c4_001	0.80	6.20	You stay out of way!
+v054	AK_B	4	c4_001	4.96	6.24	Mind your own business!
+v055	AK_B	5	c5_001	1.90	4.54	Woman, if you stand in the way of my ambition, I'll crush you.
+v056	AK_B	5	c5_001	5.12	8.46	I'm not planning to get in your way one bit.
+v057	AK_B	5	c5_001	8.86	10.58	Talk is cheap.
+v058	AK_B	5	c5_001	11.14	13.36	Then what, should I talk with my ears or eyes?
+v059	AK_B	5	c5_001	13.82	16.70	Damn, Japanese is such a pain...
+v060	AK_B	5	c5_001	13.90	20.36	Argh, never mind that!
+v061	AK_B	5	c5_001	18.42	20.38	Woman, I won't go easy on you!
+v062	AK_B	6	c6_001	0.66	5.32	Now, Akane Tendo! | Under this blue sky, you shall date me!
+v063	AK_B	6	c6_001	5.28	8.34	Kuno, I'm busy.
+v064	AK_B	7	c7_001	0.00	5.70	Akane, let me cry upon your bosom!
+v065	AK_B	7	c7_001	5.98	8.04	You never learn, do you?
+v066	GM_A	0	c0_004	0.84	11.24	Not good enough, Ranma! You, beat me? | That's sweeter than persimmon jelly! Wahahaha!
+v067	GM_A	1	c1_003	0.00	5.82	Signaloni... Signaloni is calling me!
+v068	GM_A	2	c2_001	0.62	4.98	Panda, I hate to say it, but take care of Akane.
+v069	GM_A	2	c2_001	4.88	9.70	Hm? What's he on about?
+v070	GM_A	3	c3_003	0.00	10.56	Defeated, I have no reason to linger here. | At last, I can ascend to heaven.
+v071	GM_A	3	c3_003	10.50	15.34	Ah! Signaloni's soul is passing on!
+v072	GM_A	3	c3_003	16.56	19.30	This wasn't supposed to happen...
+v073	GM_A	5	c5_003	0.80	3.78	Sorry, but the power of Signaloni will be mine!
+v074	GM_A	5	c5_003	0.84	5.62	We'll see about that!
+v075	GM_A	6	c6_003	0.68	4.52	Young man, go train some more.
+v076	GM_A	6	c6_003	4.66	5.78	Ahahahaha!
+v077	GM_A	6	c6_003	6.10	10.64	That I, Tatewaki Kuno, should be bested...
+v078	GM_A	7	c7_003	0.70	4.10	Wahaha! I beat the Master!
+v079	GM_A	7	c7_003	4.28	8.00	You're a greedy disciple to the core.
+v080	GM_A	7	c7_003	8.24	11.44	Well, I AM your disciple, Master.
+v081	GM_B	0	c0_005	0.80	5.72	"I'll beat it out of you if I have to! | This ""Signaloni"" secret!"
+v082	GM_B	0	c0_005	5.78	15.02	I told you! Red means stop! | Yellow means caution! Green means...
+v083	GM_B	0	c0_005	14.60	18.94	Ow... I'm sick of hearing that!
+v084	GM_B	1	c1_004	0.86	5.22	To think I'd have to fight Mr. Saotome...
+v085	GM_B	1	c1_004	5.18	8.64	Fate is cruelly ironic.
+v086	GM_B	2	c2_002	0.94	8.38	Oh, it's just the panda.
+v087	GM_B	2	c2_002	2.98	4.80	I'll save Akane!
+v088	GM_B	2	c2_002	5.00	8.42	Hm? Did something happen to Akane?
+v089	GM_B	3	c3_004	1.62	4.86	Wh-what?! Someone got here first?!
+v090	GM_B	3	c3_004	4.70	12.98	While you were all fighting, I watched from the side, | waiting for the Hachibu Rock to be broken.
+v091	GM_B	3	c3_004	13.16	17.50	Curses! I never thought of such a sneaky trick!
+v092	GM_B	3	c3_004	17.58	22.74	Thanks to you all, I have safely obtained the Oni's Treasure.
+v093	GM_B	3	c3_004	23.08	29.08	In other words, the soul of the oni called Signaloni | has merged with me.
+v094	GM_B	3	c3_004	30.00	32.84	My grand ambition... ruined!
+v095	GM_B	3	c3_004	33.88	37.46	Now I truly fear nothing!
+v096	GM_B	3	c3_004	37.76	41.64	Who dares disturb my slumber?
+v097	GM_B	3	c3_004	41.78	48.16	For as of this moment, I possess the power | of the mightiest oni, Signaloni!
+v098	GM_B	3	c3_004	49.32	52.94	And I no longer need to turn into Asura.
+v099	GM_B	3	c3_004	53.40	56.42	So it's farewell to stiff shoulders!
+v100	GM_B	3	c3_004	56.40	63.08	
+v101	GM_B	3	c3_004	56.96	63.08	My name is Signaloni. None can match my fists!
+v102	GM_B	3	c3_004	63.08	69.86	Now, please be the test subjects for my new power.
+v103	GM_B	3	c3_004	70.16	77.14	I won't give up yet! I'll drag Signaloni's soul | right out of your body!
+v104	GM_B	3	c3_004	78.54	79.30	
+v105	GM_B	5	c5_004	0.84	4.60	Genma Saotome! You'd get in my way again?!
+v106	GM_B	5	c5_004	4.74	9.50	Heir of the Kumon Dojo. | It seems we're after the same thing.
+v107	GM_B	6	c6_004	0.76	4.84	As the father of Ranma Saotome, | you shall not pass!
+v108	GM_B	6	c6_004	4.86	8.54	A father's lot is hard when his son is a disgrace.
+v109	GM_B	7	c7_004	0.68	3.48	Master, please step aside.
+v110	GM_B	7	c7_004	3.98	9.40	Now, Genma. Keeping the treasure all to yourself? | Insolent disciple!
+v111	GM_B	7	c7_004	5.96	9.48	
+v112	GM_B	7	c7_004	9.68	14.30	Haven't you the decency to give it | to your aged master?
+v113	GM_B	7	c7_004	14.62	17.84	Rest assured. Not one bit.
+v114	HA_A	0	c0_006	0.62	5.18	Now, I'm off for a rendezvous with that girl!
+v115	HA_A	0	c0_006	6.74	8.44	Dammit!
+v116	HA_A	1	c1_005	0.74	7.16	Losing to an old man like me... that's my Akane. | Much obliged!
+v117	HA_A	1	c1_005	7.80	10.64	Oh no, you're welcome.
+v118	HA_A	2	c2_003	0.64	7.14	Youngsters are all bluster. Against an old geezer like me...
+v119	HA_A	3	c3_005	0.00	5.90	Genma, never forget to stay humble.
+v120	HA_A	4	c4_003	0.62	10.28	Sorry about that. To make up for it, | let me tend to your wounds!
+v121	HA_A	4	c4_003	8.18	10.34	Shampoo rather die!
+v122	HA_A	6	c6_005	0.76	7.22	Beat me? You're 1,137 years and 6 days too early!
+v123	HA_A	6	c6_005	7.48	15.42	Defeat does not suit Tatewaki Kuno! | That match is void. That is all!
+v124	HA_A	7	c7_005	0.00	11.18	Defeated, I have no reason to linger here. | At last, I can ascend to heaven.
+v125	HA_A	7	c7_005	11.08	18.26	Ooh, the oni's soul is passing on. | Ooh, and the girl's running away too!
+v126	HA_B	0	c0_007	0.80	9.22	Ranma, you're the last one. | Once I beat you, that girl and I...
+v127	HA_B	0	c0_007	9.06	11.72	What're you babbling about?
+v128	HA_B	1	c1_006	0.64	5.30	Grandpa, are you okay? | Don't push yourself too hard.
+v129	HA_B	1	c1_006	5.16	8.68	Ohh, Akane, you're so sweet.
+v130	HA_B	2	c2_004	0.72	2.80	Don't expect mercy just 'cause you're old.
+v131	HA_B	2	c2_004	2.98	7.06	Mercy? That's my line!
+v132	HA_B	3	c3_006	0.60	5.78	Master! I won't give up this island's treasure, | even if it kills me!
+v133	HA_B	3	c3_006	6.06	9.78	Hmph, what a greedy disciple.
+v134	HA_B	4	c4_004	0.68	4.20	Shampoo, go on a date with me!
+v135	HA_B	4	c4_004	4.32	6.80	You better off drinking tea with Great-Grandmother.
+v136	HA_B	6	c6_006	0.92	6.10	Hmph! You think an old geezer can match me?!
+v137	HA_B	6	c6_006	6.18	11.90	Big attitude for a wet-behind-the-ears brat. | Time for a spanking!
+v138	HA_B	7	c7_006	0.78	8.96	Ooh, just the beauty I imagined! | As promised, I chased off the scoundrels.
+v139	HA_B	7	c7_006	5.20	8.76	
+v140	HA_B	7	c7_006	9.12	13.84	Now we take the treasure home, | and it's off on our date!
+v141	HA_B	7	c7_006	14.10	17.20	But there's still you left, isn't there?
+v142	HA_B	7	c7_006	17.54	20.28	Hm? What a cruel thing to say!
+v143	HA_B	7	c7_006	17.88	26.16	After I worked up a sweat beating the pests for you!
+v144	HA_B	7	c7_006	26.04	31.78	Thanks to you all, I have safely obtained the Oni's Treasure.
+v145	HA_B	7	c7_006	32.42	38.02	In other words, the soul of the oni called Signaloni | has merged with me.
+v146	HA_B	7	c7_006	38.52	42.54	That's right, that's right... Eh? What? What was that?
+v147	HA_B	7	c7_006	42.88	46.84	Now I truly fear nothing!
+v148	HA_B	7	c7_006	46.82	50.48	Who dares disturb my slumber?
+v149	HA_B	7	c7_006	50.74	54.04	For as of this moment, I am the mightiest oni...
+v150	HA_B	7	c7_006	53.94	57.30	I possess the power of Signaloni!
+v151	HA_B	7	c7_006	58.70	62.52	And I no longer need to turn into Asura.
+v152	HA_B	7	c7_006	64.02	66.90	So it's farewell to stiff shoulders!
+v153	HA_B	7	c7_006	66.76	73.30	My name is Signaloni. None can match my fists!
+v154	HA_B	7	c7_006	73.26	80.62	Now, please be the test subject for my new power.
+v155	HA_B	7	c7_006	81.02	84.34	Tricking a poor, helpless old man!
+v156	HA_B	7	c7_006	84.56	89.84	Then at least I'll take that Signaloni power for myself!
+v157	HA_B	7	c7_006	89.72	89.92	
+v158	KM_A	0	c0_008	0.86	3.96	With this, the Oni's Treasure - Signaloni - is mine.
+v159	KM_A	0	c0_008	4.34	6.36	
+v160	KM_A	0	c0_008	4.48	10.16	What? Signaloni? Like a traffic signal? | Red means stop, yellow means caution, green means go?
+v161	KM_A	0	c0_008	10.76	12.28	Not THAT signal!
+v162	KM_A	0	c0_008	12.98	14.90	Then what signal are you talking about?!
+v163	KM_A	0	c0_008	16.40	18.62	What a confusing name for a treasure!
+v164	KM_A	1	c1_007	0.86	2.24	I lost...
+v165	KM_A	1	c1_007	2.10	5.50	I'll get the Oni's Treasure. Count on it.
+v166	KM_A	2	c2_005	0.68	3.64	You should've just run away while you had the chance.
+v167	KM_A	2	c2_005	3.34	5.28	Ugh! I let my guard down!
+v168	KM_A	3	c3_007	0.78	4.36	Now the Oni's Treasure, Signaloni, is mine!
+v169	KM_A	3	c3_007	4.60	10.28	Signaloni? Like a signal? Red means stop, | yellow means caution, and when it's green...
+v170	KM_A	3	c3_007	9.78	13.10	Don't you and your son pull the same dumb joke!
+v171	KM_A	3	c3_007	13.26	16.20	An oni of true power: SIGNAL-ONI!
+v172	KM_A	3	c3_007	16.72	20.54	I see. You should've said so from the start.
+v173	KM_A	3	c3_007	20.86	24.04	You two are the ones who got it wrong...
+v174	KM_A	5	c5_005	0.00	10.60	I am defeated. Nothing holds me to this land. | At last, I can ascend to the heavens.
+v175	KM_A	5	c5_005	10.52	13.68	Signaloni's soul is passing on.
+v176	KM_A	5	c5_005	13.80	17.64	This isn't how it was supposed to go!
+v177	KM_A	6	c6_007	0.72	3.30	You'll never break the Yamasenken like that.
+v178	KM_A	6	c6_007	3.94	5.24	
+v179	KM_A	6	c6_007	4.38	8.82	Oh well. Let's call it a draw for today.
+v180	KM_A	7	c7_007	0.84	4.76	Until I get Signaloni, nobody can stop me.
+v181	KM_A	7	c7_007	4.84	8.48	Blast that Genma, cooking up such a rotten technique!
+v182	KM_B	0	c0_009	0.64	3.74	Doesn't look like we'll be teaming up.
+v183	KM_B	0	c0_009	4.30	8.96	That's right. You crush every last rival - that's the rule.
+v184	KM_B	1	c1_008	0.68	3.32	You look like you won't give up the Oni's Treasure.
+v185	KM_B	1	c1_008	3.90	6.98	Of course. Don't expect mercy just because you're a girl.
+v186	KM_B	2	c2_006	0.72	4.34	So you're Ryu Kumon. Ranma's told me about you.
+v187	KM_B	2	c2_006	5.28	8.46	If he has, you'd know it's smarter to run.
+v188	KM_B	3	c3_008	0.78	3.54	Looks like we're after the same thing, Genma Saotome.
+v189	KM_B	3	c3_008	4.36	10.54	Wh-what? I haven't the faintest idea | what you're talking about!
+v190	KM_B	5	c5_006	0.64	2.78	Damn! Someone beat me to it!
+v191	KM_B	5	c5_006	3.02	13.26	A brazen person like you kindly smashed the Hachibu Rock, | so I found the seal without any trouble.
+v192	KM_B	5	c5_006	13.72	15.12	Then what about Signaloni?
+v193	KM_B	5	c5_006	15.94	21.00	
+v194	KM_B	5	c5_006	16.06	27.28	Thanks to you, I've safely obtained the Oni's Treasure. | That is, the soul of the oni called Signaloni | has merged with me.
+v195	KM_B	5	c5_006	27.28	30.98	Damn! You did what I was going to do!
+v196	KM_B	5	c5_006	31.26	35.36	Now I truly fear nothing.
+v197	KM_B	5	c5_006	35.14	38.82	Who dares disturb my slumber?
+v198	KM_B	5	c5_006	39.06	44.90	After all, from this moment on I have the power | of the mightiest oni, Signaloni.
+v199	KM_B	5	c5_006	46.04	52.76	I no longer need to turn into Asura, | so farewell to stiff shoulders!
+v200	KM_B	5	c5_006	54.06	56.02	My name is Signaloni.
+v201	KM_B	5	c5_006	57.34	61.04	None can match my fists!
+v202	KM_B	5	c5_006	60.82	67.86	Now, please be the test subject for my new power.
+v203	KM_B	5	c5_006	68.62	73.14	Then I'll drag Signaloni out of your body by force!
+v204	KM_B	6	c6_008	0.60	15.58	Class 2-E, Tatewaki Kuno! Brilliant of mind, fair of face, | and a genius of the sword - | men call me the Blue Thunder of Furinkan High!
+v205	KM_B	6	c6_008	16.36	17.30	Is that so.
+v206	KM_B	7	c7_008	0.92	4.88	That stance! The Saotome Yamasenken?
+v207	KM_B	7	c7_008	5.40	9.86	You know your stuff, old man. Then give up already.
+v208	KM_B	7	c7_008	10.30	16.34	Hmph! Happosai won't lose to a technique | some disciple of mine dreamed up!
+v209	KN_A	0	c0_010	0.70	4.24	Then you shall help me at once, Ranma Saotome.
+v210	KN_A	0	c0_010	4.64	7.60	Something's seriously wrong with this picture.
+v211	KN_A	1	c1_009	0.70	5.38	Forgive me, Akane Tendo. | I'll take you on a nice long date later.
+v212	KN_A	2	c2_007	0.64	24.76	Hmph, another dull fight. A match whose outcome | is certain holds no interest at all. | Truly, a genius is only satisfied fighting himself. | Ah, if only the world would give birth to a second me! | Shut up!
+v213	KN_A	3	c3_009	0.68	6.94	Splendid. I may just fall for my own prowess.
+v214	KN_A	3	c3_009	6.68	13.94	Well, er... how about we settle this | by splitting the treasure fifty-fifty?
+v215	KN_A	5	c5_007	0.70	5.50	To be perfect in every way... what a sin it is.
+v216	KN_A	5	c5_007	5.42	7.66	Yeah, sure.
+v217	KN_A	6	c6_009	0.00	10.58	I am defeated. Nothing holds me to this land. | At last, I can ascend to the heavens.
+v218	KN_A	6	c6_009	10.58	14.06	By the way, where is the treasure?
+v219	KN_A	6	c6_009	15.30	18.00	This isn't how it was supposed to go...
+v220	KN_A	7	c7_009	0.70	4.62	Old soldiers just fade away - how true.
+v221	KN_A	7	c7_009	4.62	9.34	Grr! Kicking a poor helpless old man around!
+v222	KN_B	0	c0_011	0.78	7.94	Ah, Ranma Saotome. Coming all this way to help me | to the very end - a most admirable spirit!
+v223	KN_B	0	c0_011	8.72	10.96	What kind of nonsense are you spouting?
+v224	KN_B	1	c1_010	0.62	4.82	Kuno, I'm knocking you out of the race right here.
+v225	KN_B	1	c1_010	4.64	8.70	Akane Tendo, you wish to date me that badly?
+v226	KN_B	1	c1_010	9.08	12.30	How do you get THAT out of what I said?!
+v227	KN_B	1	c1_010	12.66	15.60	Such a modest maiden, Akane Tendo.
+v228	KN_B	1	c1_010	16.30	20.40	Very well! If you win, | I shall grant you a date as your reward!
+v229	KN_B	2	c2_008	0.86	3.56	Gotta clear the pests out of the way by force.
+v230	KN_B	2	c2_008	4.10	11.60	I, Tatewaki Kuno, the Blue Thunder of Furinkan High, | shall not lose to the likes of you!
+v231	KN_B	3	c3_010	0.54	5.74	Kuno, isn't it? Say... how about teaming up with me?
+v232	KN_B	3	c3_010	6.08	13.72	Hmph. The father of Ranma Saotome is as good as my foe. | I have no hand to offer you!
+v233	KN_B	5	c5_008	0.66	5.02	Hmph, as if you're worthy of the Oni's Treasure!
+v234	KN_B	5	c5_008	5.32	17.84	Heh heh. Sorry, but handsome, well-built, wealthy, | a man of character, strong and wise - | I am more than worthy!
+v235	KN_B	6	c6_010	2.18	5.14	Why, this is the garden of my own mansion!
+v236	KN_B	6	c6_010	4.94	12.60	Pardon me. The shock of the seal breaking | has blown your mansion to pieces.
+v237	KN_B	6	c6_010	13.20	16.56	Ah, what a cruel trick of fate!
+v238	KN_B	6	c6_010	16.90	21.20	Hmph, a mansion or two is nothing to me.
+v239	KN_B	6	c6_010	21.76	28.74	By the way, fair maiden, have you seen | anything like a treasure chest around here?
+v240	KN_B	6	c6_010	29.56	36.70	Thanks to you, I've safely obtained the Oni's Treasure.
+v241	KN_B	6	c6_010	37.10	43.32	That is, the soul of the oni called Signaloni | has merged with me.
+v242	KN_B	6	c6_010	44.04	49.98	Ha ha ha! No, no, there's no need to thank me. | ...Huh?
+v243	KN_B	6	c6_010	50.10	53.66	Now I truly fear nothing.
+v244	KN_B	6	c6_010	53.74	57.52	Who dares disturb my slumber?
+v245	KN_B	6	c6_010	57.40	64.80	After all, from this moment on I have the power | of the mightiest oni, Signaloni.
+v246	KN_B	6	c6_010	65.90	69.84	I no longer need to turn into Asura,
+v247	KN_B	6	c6_010	71.22	74.10	so farewell to stiff shoulders!
+v248	KN_B	6	c6_010	74.60	81.28	My name is Signaloni. | None can match my fists!
+v249	KN_B	6	c6_010	81.28	88.52	Now, please be the test subject for my new power.
+v250	KN_B	6	c6_010	87.38	88.32	
+v251	KN_B	6	c6_010	88.40	92.56	Hmph. You want a date with me that badly?
+v252	KN_B	6	c6_010	89.00	95.42	Very well, I accept!
+v253	KN_B	7	c7_010	0.86	5.74	The treasure is mine! | I won't share it with anyone! Anyone!
+v254	KN_B	7	c7_010	6.02	9.94	So you show yourself, monster! I shall smite you!
+v255	OPENING	0	c0_012	0.76	6.26	Sounds like fun. Let's have a look at this Oni's Treasure.
+v256	OPENING	0	c0_012	6.60	10.12	Hey, so what is this Oni's Treasure, any-- Eek!
+v257	OPENING	0	c0_012	10.50	11.18	Wha-?!
+v258	OPENING	0	c0_012	11.14	15.86	I never imagined anyone else was searching for the treasure.
+v259	OPENING	0	c0_012	16.78	22.16	Perhaps this, too, is a trial the gods have sent me.
+v260	OPENING	0	c0_012	22.56	25.56	What the...? Are you drunk in broad daylight?
+v261	OPENING	0	c0_012	25.30	30.74	It can't be helped. I shall be taking this young lady with me.
+v262	OPENING	0	c0_012	31.56	32.86	A hostage...
+v263	OPENING	0	c0_012	33.76	36.60	Ah, it sounds so deliciously wicked.
+v264	OPENING	0	c0_012	36.66	39.80	How the heck did you get THAT out of this?!
+v265	OPENING	0	c0_012	39.98	49.48	If you truly want her back, give up the Oni's Treasure, | and we have a deal.
+v266	OPENING	0	c0_012	50.44	53.12	Akane!
+v267	OPENING	1	c1_011	0.70	5.16	I wonder what the Oni's Treasure is. I'm getting all excited!
+v268	OPENING	1	c1_011	5.78	11.68	Yeah, but if it all turns out to be a hoax, | I sure won't be laughing.
+v269	OPENING	1	c1_011	13.70	15.78	Looks like somebody's laughing.
+v270	OPENING	1	c1_011	16.02	21.38	You both seemed so much in a picnic mood | that I couldn't help laughing.
+v271	OPENING	1	c1_011	21.72	22.18	Who's there?
+v272	OPENING	1	c1_011	22.96	27.78	To think you don't know the grave secret | hidden in the Oni's Treasure...
+v273	OPENING	1	c1_011	28.32	31.74	It seems I worried far too much.
+v274	OPENING	1	c1_011	31.52	35.00	What? A grave secret is hidden in it?
+v275	OPENING	1	c1_011	35.50	44.28	Oh no, how careless of me! If word of it gets out, | crowds of people will surely come to steal the treasure!
+v276	OPENING	1	c1_011	44.74	47.04	H-hey, let go! Wh-why me too?!
+v277	OPENING	1	c1_011	48.24	49.36	Ranma!
+v278	OPENING	2	c2_009	0.64	9.76	The Oni's Treasure? Wait for me, Akane. | I'll get it for sure, and then you and I... you and I...
+v279	OPENING	2	c2_009	9.32	12.56	Huh? Did you say something, Ryoga?
+v280	OPENING	2	c2_009	13.22	19.66	N-no... I was just wondering what this Oni's Treasure is...
+v281	OPENING	2	c2_009	19.62	23.26	That is nothing you need to know about.
+v282	OPENING	2	c2_009	23.96	28.84	Geez, one after another... What's with this Oni's Treasure?
+v283	OPENING	2	c2_009	28.60	31.26	Hey! Where are you taking Akane?!
+v284	OPENING	2	c2_009	32.40	35.70	Hey, let go of me! Ah!
+v285	OPENING	2	c2_009	35.26	35.86	
+v286	OPENING	2	c2_009	36.10	37.32	Akane!
+v287	OPENING	3	c3_011	0.70	3.10	The Oni's Treasure, eh...
+v288	OPENING	3	c3_011	0.80	9.06	To think I'd ever cross paths with Signaloni...
+v289	OPENING	3	c3_011	9.18	11.92	What are you grinning about with that creepy face?
+v290	OPENING	3	c3_011	12.50	15.02	"Pop, what's this about a ""Signaloni""?"
+v291	OPENING	3	c3_011	16.38	21.12	You know, red means stop, yellow means caution, | green means go - THAT kind of signal!
+v292	OPENING	3	c3_011	22.90	26.00	Damn old man, you're hiding something.
+v293	OPENING	3	c3_011	26.40	28.12	Want to know, Ranma?
+v294	OPENING	3	c3_011	26.50	30.96	Well, I'm not telling you!
+v295	OPENING	4	c4_005	0.72	9.46	Oni's Treasure, so romantic!
+v296	OPENING	4	c4_005	4.44	9.66	If we get treasure, it help when Shampoo marry Ranma!
+v297	OPENING	4	c4_005	9.94	11.94	Don't go deciding that on your own!
+v298	OPENING	4	c4_005	12.36	24.82	No need be so shy.
+v299	OPENING	4	c4_005	15.54	20.62	Marry Shampoo - that best thing for Ranma.
+v300	OPENING	4	c4_005	21.60	24.90	So we hunt treasure together!
+v301	OPENING	4	c4_005	25.40	26.98	I'm afraid not.
+v302	OPENING	4	c4_005	27.28	28.46	Who are you?
+v303	OPENING	4	c4_005	28.88	36.94	I am a lovely young maiden who has come from afar | to obtain the Oni's Treasure.
+v304	OPENING	4	c4_005	37.00	40.64	Girl who call herself pretty is never any good.
+v305	OPENING	4	c4_005	41.22	45.98	What a pity I cannot show you my face.
+v306	OPENING	4	c4_005	46.68	50.98	In any case, please stay away from the Oni's Treasure.
+v307	OPENING	4	c4_005	51.56	57.06	Otherwise, I cannot guarantee this gentleman's life.
+v308	OPENING	4	c4_005	57.04	59.88	Whose life can't you guarantee?!
+v309	OPENING	4	c4_005	57.06	59.94	
+v310	OPENING	4	c4_005	60.14	61.14	
+v311	OPENING	4	c4_005	61.72	67.22	Then I shall be taking this gentleman with me. | Farewell!
+v312	OPENING	4	c4_005	67.64	68.66	You not get away!
+v313	OPENING	4	c4_005	68.64	68.98	
+v314	OPENING	5	c5_009	0.74	6.14	Fate's a funny thing. My chance to get Signaloni | has finally come.
+v315	OPENING	5	c5_009	6.56	12.10	Oh my, so you know the legend of Signaloni?
+v316	OPENING	5	c5_009	12.44	16.80	Who the hell are you? | What's with the crazy getup in broad daylight?
+v317	OPENING	5	c5_009	17.52	25.82	This is very bad. To think someone so brazen is on this island, | after the same thing as me.
+v318	OPENING	5	c5_009	26.16	29.82	What?! You know the legend of Signaloni too?!
+v319	OPENING	5	c5_009	29.82	36.34	There's no time to lose. I must find Signaloni | before this brazen person does.
+v320	OPENING	5	c5_009	36.72	38.10	Hey! Wait!
+v321	OPENING	6	c6_011	1.14	13.84	Ha ha ha! I, Tatewaki Kuno, shall surely obtain | the Oni's Treasure, for I have no flaws whatsoever.
+v322	OPENING	6	c6_011	14.60	23.44	Yet to be supreme in looks, brains, skill and status... | at times it frightens even me.
+v323	OPENING	6	c6_011	23.84	31.76	Heaven has granted me not two, not three, | but four gifts,
+v324	OPENING	6	c6_011	29.34	31.80	and still it wishes to give me more.
+v325	OPENING	6	c6_011	33.12	34.60	Am I too blessed?
+v326	OPENING	6	c6_011	36.68	48.90	No, it is only natural.
+v327	OPENING	6	c6_011	39.28	43.36	Unlike Ranma Saotome, who crawls in the dirt,
+v328	OPENING	6	c6_011	43.40	48.96	it is self-evident that fortune flocks | to a noble man of character such as I.
+v329	OPENING	6	c6_011	49.78	54.80	I was a fool to think, even for a moment, | that I was too blessed.
+v330	OPENING	6	c6_011	55.82	57.74	
+v331	OPENING	6	c6_011	55.84	59.86	No matter how blessed I am, | I can never be TOO blessed.
+v332	OPENING	6	c6_011	60.10	64.70	For it is I who deign to accept these blessings.
+v333	OPENING	6	c6_011	60.42	67.76	If anything, Heaven should thank ME.
+v334	OPENING	6	c6_011	68.06	74.54	And now everyone will lend their strength | to my new happiness.
+v335	OPENING	6	c6_011	74.80	77.44	Time I set off on the treasure hunt.
+v336	OPENING	6	c6_011	78.90	79.44	
+v337	OPENING	7	c7_011	0.80	6.90	The Oni's Treasure is mine!
+v338	OPENING	7	c7_011	4.26	7.08	With it I can finally build my dream harem!
+v339	OPENING	7	c7_011	7.48	15.50	Oh my. Do excuse me.
+v340	OPENING	7	c7_011	11.28	15.74	You were so very small, | I stepped on you without noticing.
+v341	OPENING	7	c7_011	16.36	22.10	Heh heh, what a beauty! | How about a date with me, missy?
+v342	OPENING	7	c7_011	22.52	27.64	To think you saw the beauty | hidden beneath this oni mask...
+v343	OPENING	7	c7_011	28.90	34.22	Small, ugly sir... you are no ordinary man.
+v344	OPENING	7	c7_011	34.16	39.68	Of course not! Now take off that mask | and let's go on a date!
+v345	OPENING	7	c7_011	40.86	45.48	Very well. But I have one condition.
+v346	OPENING	7	c7_011	46.32	51.16	Insolent people after the Oni's Treasure | have come to this island.
+v347	OPENING	7	c7_011	52.38	55.96	If you would drive those insolent people away...
+v348	OPENING	7	c7_011	55.96	57.60	Then it's a date!
+v349	OPENING	7	c7_011	57.82	63.92	No - once you've driven them away, | and I've taken the Oni's Treasure home...
+v350	OPENING	7	c7_011	64.34	67.10	...then you shall have your wish.
+v351	OPENING	7	c7_011	67.70	71.00	
+v352	OPENING	7	c7_011	67.84	74.52	So it's after we leave the island, eh? | Very well, leave it to Happosai!
+v353	OPENING	7	c7_011	74.46	77.88	
+v354	RG_A	0	c0_013	0.76	3.78	Ranma, leave Akane to me.
+v355	RG_A	0	c0_013	3.90	4.56	Ryoga!
+v356	RG_A	0	c0_013	5.18	8.64	Ranma, I'll hear your complaints later.
+v357	RG_A	0	c0_013	8.84	13.52	Hey, going that way takes you backwards.
+v358	RG_A	0	c0_013	16.52	18.96	I... believe in myself.
+v359	RG_A	2	c2_010	0.00	10.58	I am defeated. Nothing holds me to this land. | At last, I can ascend to the heavens.
+v360	RG_A	2	c2_010	10.74	14.20	I'll go easy on you today.
+v361	RG_A	2	c2_010	14.66	18.32	This isn't how it was supposed to go.
+v362	RG_A	3	c3_012	0.74	3.62	Akane matters more to me than any treasure!
+v363	RG_A	4	c4_006	0.72	4.28	I'll rescue Akane. Count on it.
+v364	RG_A	5	c5_010	0.80	4.50	Don't get the wrong idea. I don't care about the treasure.
+v365	RG_A	6	c6_012	0.70	5.24	
+v366	RG_A	6	c6_012	0.84	8.54	Not so tough after all. | To think I, Tatewaki Kuno, would be bested... | This must be a dream.
+v367	RG_A	7	c7_012	1.68	5.88	Hey! Don't you know it's | Respect for the Elderly Week?
+v368	RG_A	7	c7_012	6.18	7.20	Never heard of it.
+v369	RG_B	0	c0_014	0.80	1.52	
+v370	RG_B	0	c0_014	0.84	5.08	Ryoga? Weren't you off to rescue Akane?
+v371	RG_B	0	c0_014	5.56	11.10	Oh, I'm going. Right after I beat you, | since you're in the way.
+v372	RG_B	0	c0_014	11.34	14.82	You got lost, didn't you?
+v373	RG_B	0	c0_014	17.66	20.40	Nasty as ever, Ranma.
+v374	RG_B	2	c2_011	0.62	3.92	You! How dare you put Akane through that!
+v375	RG_B	2	c2_011	4.00	8.32	Oh my, I didn't know I'd earned such gratitude.
+v376	RG_B	2	c2_011	8.30	12.70	No, no, there's no need to thank me. | I only did what anyone would.
+v377	RG_B	2	c2_011	12.90	15.68	How does any of that sound like thanks?!
+v378	RG_B	2	c2_011	16.00	21.38	Thanks to you, I've safely obtained the Oni's Treasure.
+v379	RG_B	2	c2_011	21.86	28.06	That is, the soul of the oni called Signaloni | has merged with me.
+v380	RG_B	2	c2_011	29.02	32.84	You! You're not listening to a word I say!
+v381	RG_B	2	c2_011	33.32	37.00	Now I truly fear nothing.
+v382	RG_B	2	c2_011	37.04	40.26	Who dares disturb my slumber?
+v383	RG_B	2	c2_011	40.62	46.94	After all, from this moment on I have the power | of the mightiest oni, Signaloni.
+v384	RG_B	2	c2_011	47.74	51.48	I no longer need to turn into Asura,
+v385	RG_B	2	c2_011	52.92	55.30	so farewell to stiff shoulders!
+v386	RG_B	2	c2_011	55.24	62.28	My name is Signaloni. | None can match my fists!
+v387	RG_B	2	c2_011	58.80	62.14	
+v388	RG_B	2	c2_011	62.66	69.30	Now, please be the test subject for my new power.
+v389	RG_B	2	c2_011	70.16	74.36	Hmph, I won't be satisfied either | till I've punched you at least once!
+v390	RG_B	2	c2_011	74.34	76.38	
+v391	RG_B	3	c3_013	0.68	3.28	Looks like you're after the treasure, old man.
+v392	RG_B	3	c3_013	3.26	8.00	Any martial artist would drool | over the treasure on this island.
+v393	RG_B	4	c4_007	0.72	3.62	Ryoga, forget about the treasure, okay?
+v394	RG_B	4	c4_007	3.80	7.48	That might suit you fine, but it's not happening.
+v395	RG_B	5	c5_011	0.82	9.50	Huh? Looks like I've got a tough one here. | We'll fight over the treasure sooner or later - | might as well settle it now.
+v396	RG_B	6	c6_013	0.70	2.90	Tch, what a pest!
+v397	RG_B	6	c6_013	3.32	4.16	
+v398	RG_B	6	c6_013	3.40	8.42	A pest, you say? | Aha, you must be jealous of me!
+v399	RG_B	7	c7_013	0.78	5.60	From here on, it's Happosai's time to shine! | Step aside, youngster!
+v400	RG_B	7	c7_013	6.18	9.62	Right back at you. Step aside, old man!
+v401	RM_A	0	c0_015	0.58	10.52	I am defeated. I have no reason to remain in this land. | At last I can ascend to Heaven.
+v402	RM_A	0	c0_015	10.56	14.50	Looks like that Signaloni thing passed on.
+v403	RM_A	0	c0_015	15.50	18.08	This isn't how it was supposed to go...
+v404	RM_A	2	c2_012	0.94	4.96	So who was it that was gonna save Akane again?
+v405	RM_A	2	c2_012	5.44	8.48	Not yet! This fight isn't over yet!
+v406	RM_A	3	c3_014	0.66	4.82	Ranma, go on - step over your father's corpse!
+v407	RM_A	3	c3_014	5.22	6.42	Don't mind if I do!
+v408	RM_A	4	c4_008	0.72	3.96	Shampoo, did you see a girl wearing an oni mask?
+v409	RM_A	4	c4_008	4.74	5.66	Shampoo not see.
+v410	RM_A	5	c5_012	0.88	3.32	Sorry, but the Saotome School never loses.
+v411	RM_A	5	c5_012	4.20	7.34	Next time... next time I'll win for sure!
+v412	RM_A	6	c6_014	0.76	5.22	Now spill it. Where's the oni girl?
+v413	RM_A	6	c6_014	5.46	13.40	Hmph, very well. By my deduction, she is almost certainly | somewhere on this island.
+v414	RM_A	6	c6_014	13.76	16.08	How is that a deduction?!
+v415	RM_A	7	c7_014	0.88	5.10	Ranma! Kick an old man aside | and you'll pay for it!
+v416	RM_A	7	c7_014	5.46	8.98	I'm in a hurry! Have a nice nap there!
+v417	RM_B	0	c0_016	0.74	5.16	Found you at last, you drunk! | Now give Akane back!
+v418	RM_B	0	c0_016	5.70	6.82	
+v419	RM_B	0	c0_016	7.10	8.08	Rouge!
+v420	RM_B	0	c0_016	7.88	20.26	Thanks to you, I have safely obtained the Oni's Treasure.
+v421	RM_B	0	c0_016	14.22	20.26	In other words, the soul of the oni called Signaloni | has merged with me.
+v422	RM_B	0	c0_016	20.60	23.94	What?! Then the treasure was...?
+v423	RM_B	0	c0_016	24.48	28.36	Now I truly fear nothing!
+v424	RM_B	0	c0_016	28.20	32.04	Who dares disturb my slumber?
+v425	RM_B	0	c0_016	31.82	38.40	For as of this moment, I have the power | of the mightiest oni, Signaloni.
+v426	RM_B	0	c0_016	39.12	42.92	I no longer even need to turn into Asura.
+v427	RM_B	0	c0_016	43.96	46.32	Farewell to stiff shoulders!
+v428	RM_B	0	c0_016	46.56	53.06	My name is Signaloni. None can match my fists!
+v429	RM_B	0	c0_016	53.04	59.66	Now, please be the test subject for my new powers.
+v430	RM_B	0	c0_016	56.72	58.18	
+v431	RM_B	0	c0_016	58.18	59.38	
+v432	RM_B	0	c0_016	60.12	62.24	Quit talking nonsense!
+v433	RM_B	2	c2_013	0.70	6.82	Off to save Akane, huh? Well, Ranma, | I'm the only one who can save her!
+v434	RM_B	2	c2_013	8.12	12.32	Sorry, Ryoga, but nobody needs you here!
+v435	RM_B	3	c3_015	1.40	2.54	
+v436	RM_B	3	c3_015	3.60	6.84	You damn old man, what's the big idea?!
+v437	RM_B	3	c3_015	6.96	11.46	Ranma, I shall teach you | the secret of the Saotome School.
+v438	RM_B	3	c3_015	12.68	18.70	When a parent sees treasure, he throws his child | into the ravine, like the lion and its cub!
+v439	RM_B	3	c3_015	19.76	22.72	Behold - the Lion's Ravine Battle!
+v440	RM_B	3	c3_015	23.08	24.28	
+v441	RM_B	3	c3_015	23.12	27.58	"Lion's Ravine? Don't you mean | ""fight like a lion""?"
+v442	RM_B	3	c3_015	27.44	31.44	The meaning's totally, TOTALLY different!
+v443	RM_B	3	c3_015	33.92	35.84	Say no more, my son.
+v444	RM_B	4	c4_009	0.64	9.64	Aiyaa! Forget Akane! Find treasure with Shampoo, | and we build happiness together!
+v445	RM_B	4	c4_009	10.30	12.16	I-I've got no time for that!
+v446	RM_B	5	c5_013	0.80	4.94	Looks like you want to settle this with fists.
+v447	RM_B	5	c5_013	5.36	9.44	That's right. I've been waiting here to fight you.
+v448	RM_B	6	c6_015	0.92	5.04	Hey, Kuno, did you see a weird girl | in an oni mask?
+v449	RM_B	6	c6_015	5.48	10.88	Hmph, if you want me to tell you, | defeat me, Tatewaki Kuno!
+v450	RM_B	7	c7_015	0.66	7.04	I'm the one who'll rescue little Akane! | Ranma, let me put you down for a nap.
+v451	RM_B	7	c7_015	7.60	13.44	Old man... get in my way, | and I'll put YOU to sleep for good!
+v452	RUSUDEN	0	c0_017	0.00	6.74	Yo, it's Ranma.
+v453	RUSUDEN	0	c0_017	1.32	4.20	Sorry, I'm out right now.
+v454	RUSUDEN	0	c0_017	4.68	6.76	If you need something, leave a message!
+v455	RUSUDEN	1	c1_012	0.00	7.14	Yo, it's Ranma.
+v456	RUSUDEN	1	c1_012	1.32	4.28	Sorry, I'm out right now.
+v457	RUSUDEN	1	c1_012	4.82	7.14	If you need something, leave a message!
+v458	RUSUDEN	2	c2_014	0.00	6.70	Hi, it's Akane! Sorry, I'm not home right now. | Please leave a message!
+v459	RUSUDEN	3	c3_016	0.00	8.18	I have no idea where I am right now. | Leave a message if you want. | Hey, who ARE you, anyway?!
+v460	RUSUDEN	4	c4_010	0.00	7.94	Genma Saotome here. I'm off on a training journey. | Leave a message. Bottoms up!
+v461	RUSUDEN	5	c5_014	0.00	8.24	Ni hao, this Shampoo! So sad, Shampoo not here now. | Please leave message!
+v462	RUSUDEN	6	c6_016	0.00	6.16	This is Ryu Kumon. I'm off training, so I'm not here. | Leave a message if you need me.
+v463	RUSUDEN	7	c7_016	0.00	7.38	This is Tatewaki Kuno. I am currently out.
+v464	RUSUDEN	7	c7_016	3.70	7.40	If you wish to date me, leave a message.
+v465	RUSUDEN	8	c8_000	0.00	8.96	It's me, Happosai! Sorry, I'm out right now.
+v466	RUSUDEN	8	c8_000	2.54	4.96	
+v467	RUSUDEN	8	c8_000	5.34	8.96	Leave a message - if you're a cute girl!
+v468	RUSUDEN	9	c9_000	0.00	9.24	Hello, this is Rouge. I'm afraid I'm out at the moment. | Please leave a message.
+v469	SP_A	0	c0_018	0.70	5.98	Aiyaa, sorry! Shampoo get carried away | and fight for real!
+v470	SP_A	0	c0_018	6.14	7.50	Ow, ow, ow...
+v471	SP_A	0	c0_018	7.98	10.94	Huh? What's that supposed to mean?
+v472	SP_A	0	c0_018	11.14	18.26	Shampoo beat oni, get treasure, | then straight to honeymoon!
+v473	SP_A	0	c0_018	19.06	21.94	So you wait here and look forward to it!
+v474	SP_A	1	c1_013	0.92	3.18	Now Ranma is mine!
+v475	SP_A	2	c2_015	0.82	2.86	Come back and try again.
+v476	SP_A	2	c2_015	2.72	4.62	Damn, I let my guard down!
+v477	SP_A	4	c4_011	0.00	10.60	I am defeated. I have no reason to remain in this land. | At last I can ascend to Heaven.
+v478	SP_A	4	c4_011	10.92	18.02	Oni leaving her body! | This isn't how it was supposed to go...
+v479	SP_A	5	c5_015	0.56	3.30	You all talk, no big deal.
+v480	SP_A	5	c5_015	3.28	4.48	Damn it!
+v481	SP_A	6	c6_017	0.70	6.54	To defeat me... Hmph. | Did you want a date with me that badly?
+v482	SP_A	6	c6_017	6.12	7.94	You go dream by yourself!
+v483	SP_A	7	c7_017	0.58	5.76	Won't you grant the dream | of an old man with few days left?
+v484	SP_A	7	c7_017	6.22	9.88	With that much energy, you live long time yet!
+v485	SP_B	0	c0_019	0.76	3.94	Ranma, good! You safe!
+v486	SP_B	0	c0_019	4.34	10.32	Yeah. For a so-called hostage, | she just dumped me halfway.
+v487	SP_B	0	c0_019	10.42	12.40	Like I'm a piece of junk or something.
+v488	SP_B	0	c0_019	12.88	22.74	But Shampoo glad you safe. | Leave rest to Shampoo.
+v489	SP_B	0	c0_019	18.10	22.78	While Shampoo teach that demon girl lesson, | you wait here.
+v490	SP_B	0	c0_019	23.06	27.80	Why do I have to wait in a place like this? It stinks. | I'm going back.
+v491	SP_B	0	c0_019	28.36	29.62	Shampoo not let you!
+v492	SP_B	1	c1_014	0.66	5.94	Before save Ranma, first Shampoo | get rid of biggest nuisance.
+v493	SP_B	1	c1_014	6.30	8.56	Who are you calling the biggest nuisance?!
+v494	SP_B	1	c1_014	8.88	13.52	You don't have to answer every little thing! | Nobody asked you!
+v495	SP_B	1	c1_014	13.80	15.08	You the one who ask.
+v496	SP_B	1	c1_014	14.12	16.98	Now, fight!
+v497	SP_B	2	c2_016	0.66	4.20	Whoa, Shampoo, I'm not handing over the treasure.
+v498	SP_B	2	c2_016	4.34	7.00	Ryoga, you want get hurt?
+v499	SP_B	4	c4_012	0.68	7.22	Shampoo get Ranma back safe. | Now Shampoo beat you with no worry!
+v500	SP_B	4	c4_012	7.64	13.68	Is that so? It seems you don't know | what the Oni's Treasure really means.
+v501	SP_B	4	c4_012	13.94	15.34	What you trying to say?
+v502	SP_B	4	c4_012	15.62	26.60	Thanks to you, I have safely obtained the Oni's Treasure. | In other words, the soul of the oni called Signaloni | has merged with me.
+v503	SP_B	4	c4_012	26.48	30.32	You say treasure was oni?
+v504	SP_B	4	c4_012	30.88	34.80	Now I truly fear nothing.
+v505	SP_B	4	c4_012	35.38	38.76	Who dares disturb my slumber?
+v506	SP_B	4	c4_012	38.92	53.02	For as of this moment, I have the power | of the mightiest oni, Signaloni. | I no longer even need to turn into Asura. | Farewell to stiff shoulders!
+v507	SP_B	4	c4_012	52.98	59.08	My name is Signaloni. None can match my fists!
+v508	SP_B	4	c4_012	56.48	58.96	
+v509	SP_B	4	c4_012	59.72	66.60	Now, please be the test subject for my new powers.
+v510	SP_B	4	c4_012	67.18	72.80	Hmm, Shampoo not really understand, | but Shampoo going to beat you anyway!
+v511	SP_B	4	c4_012	72.78	74.64	
+v512	SP_B	5	c5_016	0.68	4.20	Tch, a girl. Go home if you don't want to get hurt.
+v513	SP_B	5	c5_016	4.56	8.02	Look down on girl, and YOU be one who get hurt!
+v514	SP_B	6	c6_018	0.84	4.78	Lovely maiden. If you defeat me, | I shall grant you a date.
+v515	SP_B	6	c6_018	5.14	7.96	Shampoo no time for guy who dream in broad daylight.
+v516	SP_B	6	c6_018	8.26	16.58	Hmph. Rest assured, I awoke this morning | at 4:27 and 52 seconds. Now, have at you!
+v517	SP_B	7	c7_018	0.68	6.08	Forget about Ranma and come enjoy life with me!
+v518	SP_B	7	c7_018	6.06	9.54	Sorry, Shampoo not interested in dirty old man.
+v519	SP_B	7	c7_018	9.78	17.82	How cruel! Call me a dignified elder | of many years, at least.
+v520	SP_B	7	c7_018	18.10	21.54	You settle down a LOT before you call yourself that!

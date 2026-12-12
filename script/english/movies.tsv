@@ -1,0 +1,99 @@
+ID	MOVIE	FILE	START	END	ENGLISH
+m001	DEMO	m01	0.00	2.78	Hmm, nothing to do today, eh, Kasumi?
+m002	DEMO	m01	3.72	5.92	Yes, Father. Here's your tea.
+m003	DEMO	m01	9.62	11.56	Get back here, you old goblin!
+m004	DEMO	m01	11.56	12.86	Hold it right there!
+m005	DEMO	m01	15.12	17.90	Akane! Ryoga Hibiki has returned!
+m006	DEMO	m01	18.14	21.80	Akane Tendo, is today not the perfect day for a date?
+m007	DEMO	m01	22.22	26.54	Ranma! I make lunch, we go hiking!
+m008	DEMO	m01	26.76	29.72	Hey, don't just barge into people's houses!
+m009	DEMO	m01	30.00	33.06	Ranma Saotome! I challenge you to a duel once again!
+m010	DEMO	m01	33.48	36.70	Oh my, this will be a pain to clean up.
+m011	DEMO	m01	36.88	39.86	Oh, I give up!
+m012	DEMO	m01	39.86	41.96	You guys, knock it off...
+m013	DEMO	m01	42.10	42.54	
+m014	DEMO	m01	43.58	46.44	Ah, nothing beats this feeling!
+m015	DEMO	m01	46.76	47.80	Old geezer!
+m016	ED_AKA	m02	4.38	5.08	What's up?
+m017	ED_AKA	m02	5.86	15.88	I built a memorial so the oni Rouge summoned | can rest in peace. | I kind of felt sorry for it.
+m018	ED_AKA	m02	15.80	17.76	THAT pile of junk?
+m019	ED_AKA	m02	19.62	24.82	What's junk about it?! It's makeshift, | but it's a memorial, okay?!
+m020	ED_AKA	m02	24.66	28.48	
+m021	ED_GEN	m03	0.00	5.60	What does it truly mean | to become strong, I wonder...
+m022	ED_GEN	m03	6.64	12.32	Ah, the treasure has returned to Heaven | without a trace.
+m023	ED_GEN	m03	13.56	18.98	By the way, burying me won't solve anything!
+m024	ED_GEN	m03	19.24	23.04	If you'd just talked from the start, | we wouldn't have had to fight for nothing!
+m025	ED_HAP	m04	0.00	3.46	Treasure... my treasure...
+m026	ED_HAP	m04	3.40	4.68	
+m027	ED_HAP	m04	4.60	10.66	Ho ho, Ranma! My only treasure now | is your nice plump bosom!
+m028	ED_HAP	m04	14.32	16.14	Go join the stars!
+m029	ED_KUM	m05	6.48	7.18	Ryu!
+m030	ED_KUM	m05	7.30	9.40	So long! Take care!
+m031	ED_KUM	m05	9.44	10.40	
+m032	ED_KUM	m05	13.80	17.12	I heard that area crumbles easily, though.
+m033	ED_KUM	m05	17.00	18.74	Don't just watch, help me!
+m034	ED_KUN	m06	0.00	7.80	
+m035	ED_KUN	m06	1.78	3.44	Hm? The island is trembling.
+m036	ED_KUN	m06	4.08	7.98	Because I have defeated the island's guardian god?
+m037	ED_KUN	m06	12.14	12.94	
+m038	ED_KUN	m06	12.52	18.38	Then from this day on, I, Tatewaki Kuno, | shall be its guardian god!
+m039	ED_KUN	m06	22.02	25.30	Could the island not bear such joy?
+m040	ED_KUN	m06	22.22	29.20	
+m041	ED_KUN	m06	27.40	29.26	What a sinful man I am.
+m042	ED_RAN	m07	0.66	2.28	I came to rescue you.
+m043	ED_RAN	m07	0.78	4.98	Geez, making me go to all this trouble.
+m044	ED_RAN	m07	5.20	6.64	
+m045	ED_RAN	m07	5.30	10.10	What kind of way is that to talk? | I could've managed without your help!
+m046	ED_RAN	m07	10.24	12.78	
+m047	ED_RAN	m07	11.54	16.14	Not cute at all! | Can't you even say thank you?
+m048	ED_RAN	m07	16.48	17.84	Ranma.
+m049	ED_RAN	m07	22.72	23.78	What?
+m050	ED_RAN	m07	24.00	25.84	
+m051	ED_RAN	m07	24.18	28.88	Thanks for coming to save me. | I was being stubborn, but I was really happy.
+m052	ED_RAN	m07	28.74	33.64	Well, uh, y'know... | Me too, uh...
+m053	ED_RAN	m07	35.36	38.52	Thank you, Ranma.
+m054	ED_RAN	m07	39.54	40.54	Yeah.
+m055	ED_RYO	m08	0.00	1.76	Akane!
+m056	ED_RYO	m08	5.78	9.30	Ryoga?
+m057	ED_RYO	m08	7.72	9.36	What on earth happened?
+m058	ED_RYO	m08	9.92	14.14	This way.
+m059	ED_RYO	m08	12.00	15.82	The truth about the treasure is over here.
+m060	ED_RYO	m08	15.82	19.44	Ryoga, are you sure it's this way?
+m061	ED_RYO	m08	18.00	19.26	
+m062	ED_RYO	m08	20.88	22.70	
+m063	ED_RYO	m08	21.02	24.94	Oh come on, Akane. | How could I get lost on an island this small?
+m064	ED_SHA	m09	0.00	13.28	No need be sad.
+m065	ED_SHA	m09	2.48	7.00	If you want be oni so much, | Shampoo have good job for you!
+m066	ED_SHA	m09	7.50	9.84	
+m067	ED_SHA	m09	7.96	13.30	How generous of you! | You would forgive someone like me?
+m098	ED_SHA	m09	15.60	18.60	TARGET GAME - 100 YEN A TRY
+m068	ED_SHA	m09	18.64	23.38	Now, work hard for future of Shampoo and Ranma!
+m069	ED_SHA	m09	23.40	26.48	You're a real demon, you know that?
+m070	STAFF	m11	0.00	29.98	
+m071	STAFF	m11	40.70	59.98	
+m072	STAFF	m11	60.60	62.28	
+m073	STAFF	m11	72.70	74.36	
+m074	STORYOP	m12	1.26	6.42	Long ago, Kikai Island was feared | as the home of the oni.
+m075	STORYOP	m12	14.34	16.02	Shall we stop here for lunch?
+m076	STORYOP	m12	16.16	18.10	If there's anything edible.
+m077	STORYOP	m12	18.10	25.34	Once the site of Momotaro's oni hunt, | its past was slowly fading away.
+m078	STORYOP	m12	29.82	32.56	Akane, it's absolutely delicious!
+m079	STORYOP	m12	32.46	33.86	Huh? Really?
+m080	STORYOP	m12	34.50	38.02	Don't push it, Ryoga. You're crying.
+m081	STORYOP	m12	39.84	41.16	
+m082	STORYOP	m12	43.96	48.14	Still, I'll never understand how rich folks think.
+m083	STORYOP	m12	48.34	51.34	No customers come to a place like this.
+m084	STORYOP	m12	53.64	58.08	But the legendary Hachibu Rock, | said to seal away the Oni's Treasure,
+m085	STORYOP	m12	53.76	61.20	still to this day
+m086	STORYOP	m12	58.88	61.22	keeps the form of an oni.
+m087	STORYOP	m12	62.62	64.08	A treasure hunt, huh.
+m088	STORYOP	m12	64.36	66.32	Kuno sure has time on his hands.
+m089	STORYOP	m12	67.36	71.32	Who will claim the treasure | hidden on this legendary island?
+m090	STORYOP	m12	72.04	74.70	Yes... only the oni know.
+m091	STORYOP	m12	74.30	76.48	Me, of course.
+m092	STORYOP	m12	78.00	80.08	An oni, eh? How charming.
+m093	STORYOP	m12	80.18	82.98	Hmph, I see. Interesting.
+m094	STORYOP	m12	84.40	86.66	Welcome to Kuno Island!
+m095	STORYOP	m12	89.30	89.42	
+m096	STORYOP	m12	90.18	93.12	
+m097	STORYOP	m12	93.02	93.52	
