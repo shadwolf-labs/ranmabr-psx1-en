@@ -142,3 +142,7 @@ User approved: signboard English (glossary now "approved"), the RANMA logo. EXTR
   (not in git). README with screenshots (screenshots/). Git init + push to shadwolf-labs/ranmabr-psx1-en, release v1.0.
 Next (only if the user wants): fixes from player reports -> v1.1 with tools/release.py; delete test_vs8 once the user
   has closed DuckStation.
+- Clean-up after release (user asked): deleted test_vs8, test_vs9 (= the patched disc; recreate with the patch or
+  tools/build.py), all old captures (screenshots, run logs, old save states), work/peek, work/release/check_patched.bin.
+  Kept: original disc, work/disc + work/audio + work/movies (needed to rebuild), work/release (the 1.0 patch), and five
+  PCSX-Redux save states in captures/states (character select, map early/late, story load question, EXTRA VOICE menu).
